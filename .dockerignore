@@ -1,0 +1,6 @@
+venv
+__pycache__
+*.pyc
+.git
+patients.db
+alembic/versions/__pycache__
